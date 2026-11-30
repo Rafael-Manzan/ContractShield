@@ -1,0 +1,9 @@
+@import url("shared.css");
+
+.historyTable tbody tr:hover {
+    background-color: #fbfbfe;
+}
+
+.historyTable td {
+    vertical-align: middle;
+}
